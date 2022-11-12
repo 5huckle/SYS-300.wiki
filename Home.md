@@ -2,6 +2,7 @@ Welcome to the SYS-300 wiki!
 
 This course will be about how to tech journal!
 
-[Basics]
+[Basics of Tech Journaling](https://github.com/5huckle/SYS-300/wiki/1.1-Tech-Journaling-Basics)
+
 
 
