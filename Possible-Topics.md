@@ -15,3 +15,5 @@ Week 2:
 * Practice tech journaling and plotting information for one assignment
 
 * Reflection on initial impressions / feelings about tech journaling and why?
+
+* 
