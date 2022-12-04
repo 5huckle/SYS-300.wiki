@@ -7,7 +7,7 @@ This course will be about how to tech journal!
 
 ## Deliverables
 
-[Design Project 1 Deliverables]()
+[Design Project 1 Deliverables](https://github.com/5huckle/SYS-300/wiki/Design-Project-1)
 
 
 
