@@ -1,6 +1,6 @@
 Welcome to the SYS-300 wiki!
 
-This course will be about how to tech journal!
+This 6-week course will be in good practices for your tech journal.
 
 [Basics of Tech Journaling](https://github.com/5huckle/SYS-300/wiki/1.1-Tech-Journaling-Basics)
 
