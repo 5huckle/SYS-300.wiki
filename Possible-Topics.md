@@ -1,6 +1,4 @@
-How many weeks is this? 6? 8?
-
-I am not a course planner, these are just rough ideas. There will only be one class period a week.
+In this plan, there will be 6 weeks of class. There will only be one class period a week. The basic flow of the class will be a very small lecture to demonstrate the topic of the class, then doing classwork with discussion allowed. There will not be a lot of homework, but there may be some homework assignments based on unfinished class assignments. Class assignments will revolve around practicing tech journaling mainly. It may involve very trivial work and documenting the work. 
 ***
 **Week 1: Intro to Tech Journaling**
 
