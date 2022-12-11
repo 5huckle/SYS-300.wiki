@@ -29,8 +29,14 @@ In this plan, there will be 6 weeks of class. There will only be one class perio
 * Practice using images
 
 ***
-**Week5: Start Final Project**
+**Week 5: Start Final Project**
 
 * Final project will be picking a class with a tech journal and revise it to make it more useful or organized
 
 * Possibly making a new tech journal and transferring the information over from classes to make it more organized and have everything in one repository
+
+**Week 6: Final Project, Final Thoughts about Tech Journals**
+
+* No assignments, just discussion. Class may end early
+
+* Turn in final project, chance to turn it in if it hasn't already been turned in
