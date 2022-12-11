@@ -32,10 +32,8 @@ I am not a course planner, these are just rough ideas. There will only be one cl
 
 *
 ***
-**Week5: **
+**Week5: Start Final Project**
 
-*
+* Final project will be picking a class with a tech journal and revise it to make it more useful or organized
 
-* 
-
-* 
+* Possibly making a new tech journal and transferring the information over from classes to make it more organized and have everything in one repository
