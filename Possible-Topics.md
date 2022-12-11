@@ -26,11 +26,10 @@ I am not a course planner, these are just rough ideas. There will only be one cl
 ***
 **Week 4: More Practice**
 
-* 
+* More information to plot
 
-*
+* Practice using images
 
-*
 ***
 **Week5: Start Final Project**
 
