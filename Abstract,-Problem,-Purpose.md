@@ -9,6 +9,6 @@ Tech journals are a wonderful tool, however some students struggle to use them e
 
 ### Purpose
 
-The purpose of this capstone is to teach students the methods I have learned at my years at Champlain that have helped me create a useful, organized, and information-filled tech journal. There are basic techniques to document information during an assignment that could make the undesirable tech journal seem desirable. It may not be every students first idea of enjoyment, however tech journals are important in the cyber industry and will benefit the student more than they ever could predict. Teaching students good, easy, and efficient practices can help them form useful tech journals with time to spare in their cyber career at Champlain. 
+The purpose of this capstone is to teach students the methods I (and other students) have learned at our years at Champlain that have helped us create useful, organized, and information-filled tech journals. There are basic techniques that one can use to document information during an assignment that could make the undesirable tech journal seem desirable. It may not be every students first idea of enjoyment, however tech journals are important in the cyber industry and will benefit the student more than they ever could predict. Teaching students easy and efficient practices can help them form useful tech journals with time to spare in their cyber career at Champlain. 
 
 
