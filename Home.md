@@ -13,7 +13,7 @@ This 6-week course will be available to 2nd years and above to demonstrate and g
 
 ### Course Structure
 
-[This](https://github.com/5huckle/SYS-300/wiki/Possible-Topics) is a potential outline of the course curriculum 
+[Course Outline](https://github.com/5huckle/SYS-300/wiki/Possible-Topics) 
 
 
 
