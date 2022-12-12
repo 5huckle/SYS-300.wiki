@@ -18,6 +18,8 @@ You should have a dedicated Design Project 1 page(s) in your wiki.  These pages 
 
 ### **4. Link to your Github Project Board (see below)**
 
+https://github.com/users/5huckle/projects/1
+
 ### **5. Design Project 1 Documentation pages:**
 
 * **You should have detailed documentation and write-ups for the tasks you completed during the project**
