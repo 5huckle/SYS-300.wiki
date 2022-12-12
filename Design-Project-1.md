@@ -14,7 +14,7 @@ You should have a dedicated Design Project 1 page(s) in your wiki.  These pages 
 
 ### **3. References: Update your references section on the wiki to include all your sources**
 
-[References]()
+[References](https://github.com/5huckle/SYS-300/wiki/Reference-Page)
 
 ### **4. Link to your Github Project Board (see below)**
 
