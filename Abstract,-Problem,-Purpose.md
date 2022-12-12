@@ -1,7 +1,6 @@
 ### Abstract
 
-Tech journals are a cyber students most effective study resource, if the student puts the effort and time into making it a useful resource. 
-The idea behind this capstone is that if students were given some guidance as to how to structure their tech journal in such a way that the information is clear, useful, presentable, and easily accessible, that they would use their tech journals a lot more. This capstone project will attempt to design and teach a class on how to tech journal. 
+Tech journals are a cyber students most effective study resource, if the student puts the effort and time into making it a useful resource. The idea behind this capstone is that if students were given some guidance as to how to structure their tech journal in such a way that the information is clear, useful, presentable, and easily accessible, that they would use their tech journals a lot more. This capstone project will attempt to design and teach a class on how to tech journal. 
 
 ### Problem
 
