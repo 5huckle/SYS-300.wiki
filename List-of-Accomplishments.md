@@ -1,4 +1,4 @@
-### Ongoing list of accomplishments from Fall '22 semester
+### Accomplishments from Fall '22 semester
 
 * Built a wiki designed for this class 
 
