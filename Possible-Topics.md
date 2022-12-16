@@ -2,17 +2,15 @@ In this plan, there will be 6 weeks of class. There will only be one class perio
 ***
 **Week 1: Intro to Tech Journaling**
 
-* Basics of tech journaling (what is it, why is it)
-
-* Sample tech journals while explaining large techniques used to frame information as opposed to the specific information inside
-
-* Create a wiki, set up home page for what the course will be about
+* This is where we would teach the very basics of what a tech journal is as well as the basics on how to set it up, secure it, interact with it, organize it, and write in it. This could also involve teaching tools that students can become familiar with uploading code to github and downloading repos from github
+* Teaching the basics of how to use markdown to document code. I could perhaps have a cheat sheet of sorts that students can refer to.
+* Create a new tech journal for the class or an official tech journal
 ***
 **Week 2: Tech Journal Techniques**
 
-* Learn techniques for success
+* Go over the best practices I learned from other students in my interviews. This would come after teaching students the basics of using markdown and organizing a wiki within github.
 
-* Initial impressions on tech journaling or any preferred methods + why
+* Appending the tech journal with new information given in class. 
 
 ***
 **Week 3: Practice with Tech Journaling**
