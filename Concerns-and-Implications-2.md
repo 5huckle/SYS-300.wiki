@@ -14,6 +14,9 @@ Another way this class could impact social life is the quality of people's githu
 ***
 ### Mitigation
 
+One simple way to avoid this would be to encourage all students to create tech journals that they can refer to and they can utilize in their future classes without needing to supplement the information with other people's tech journals. If everyone was able to use their own journal as reference, there would be no jealousy because there wouldn't be any information (pertaining to a specific class or assignment) that you don't have in your own journal.
+
+As for the socializing issue, that is a problem that will occur with any college curriculum. The workload required from college level professionals is simply a lot higher than high school or other locations. It is very important to plan out your time in such a way that you can have those break periods where you can see friends and take a break from work. Having a packed tech journal can help in the future with workload by saving a student time on locating information and researching things. 
 
 ***
 ### Sources
