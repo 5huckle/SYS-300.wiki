@@ -7,7 +7,9 @@
 ***
 ### Social Concerns
 
-This concern has a few aspects to it. The concern is that the github tech journal comes at a cost, that cost being social. There can be numerous reasons for this. The first being the time being dedicated to creating a tech journal can take away from a students social time. The amount of homework a student gets already eats into their time they would normally spend socializing. I speak from experience and when I saw that putting the time and effort into making a good tech journal does not take 20 minutes. It takes a committed effort, possibly over many days to accomplish a task. The effort being put into the github journal is not a waste, however it does take away from student's ability to socialize which could have negative implications. Another way github impacts social life is the quality of people's githubs. This may not be applicable for everyone, however jealously is a real thing that occurs especially when it comes to accomplishments. 
+This concern has a few aspects to it. The concern is that the github tech journal comes at a cost, that cost being social. There can be numerous reasons for this. The first being the time being dedicated to creating a tech journal can take away from a students social time. The amount of homework a student gets already eats into their time they would normally spend socializing. I speak from experience and when I saw that putting the time and effort into making a good tech journal does not take 20 minutes. It takes a committed effort, possibly over many days to accomplish a task. The effort being put into the github journal is not a waste, however it does take away from student's ability to socialize which could have negative implications. 
+
+Another way this class could impact social life is the quality of people's githubs. This may not be applicable for everyone, however jealously is a real thing that occurs especially when it comes to accomplishments. There are clear disparities in some students tech journals, this is not a reflection of skill or knowledge, but rather effort put into documentation and organizing the documentation. 
 
 ***
 ### Mitigation
@@ -18,5 +20,8 @@ This concern has a few aspects to it. The concern is that the github tech journa
 
 “Balancing School and Social Life | Hog Talk.” Uark.edu, 2022, hogtalk.uark.edu/balancing-school-and-social-life/. Accessed 16 Dec. 2022.
 
-‌I used this source to learn more about the importance of balancing out your school work and social life. It may sound like a very minor thing, but social life heavily impacts all other aspects of ones life. 
+Karambelas, Teddy. “School-Life Balance | Johns Hopkins Student Assistance Program.” Jhsap.org, 4 Nov. 2019, jhsap.org/self_help_resources/school-life_balance/. Accessed 16 Dec. 2022.
+
+
+‌I used these sources to learn more about the importance of balancing out your school work and social life. It may sound like a very minor thing, but social life heavily impacts all other aspects of ones life. 
 
