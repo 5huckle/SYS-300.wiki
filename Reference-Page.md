@@ -2,4 +2,9 @@
 
 | **Source** | **Usage** | 
 |--|--|
-| “Build Software Better, Together.” GitHub, 2022, github.com\. Accessed 16 Dec. 2022. | [Concerns and Implications](https://github.com/5huckle/SYS-300/wiki/Concerns-and-Implications) |
+| **[Concerns and Implications](https://github.com/5huckle/SYS-300/wiki/Concerns-and-Implications)** | |
+| “Build Software Better, Together.” GitHub, 2022, www.github.com\. Accessed 16 Dec. 2022. | I used this to reference the ability to make private githubs and to test public github access.  |
+| Thompson, Victoria. “5 Ways to Maintain a Professional Online Presence.” Edutopia, George Lucas Educational Foundation, 9 Nov. 2022, www.edutopia.org/article/5-ways-to-maintain-a-professional-online-presence. Accessed 16 Dec. 2022. |‌I used this source to learn more about having a professional online presence and what that means for college students. This project is asking students to create a further online presence of themselves, it has to reflect their professional nature for future employers.|
+|  |  |
+|  |  |
+|  |  |
