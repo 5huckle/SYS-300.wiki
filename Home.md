@@ -9,10 +9,11 @@ Welcome to the SYS-300 wiki!
 
 [Design Project 1 Deliverables](https://github.com/5huckle/SYS-300/wiki/Design-Project-1)
 
+(Design Project 2)[https://github.com/5huckle/SYS-300/wiki/Design-Project-2]
+
 [Abstract, Problem, Purpose](https://github.com/5huckle/SYS-300/wiki/Abstract,-Problem,-Purpose)
 
 [Accomplishments](https://github.com/5huckle/SYS-300/wiki/List-of-Accomplishments)
-
 
 ### Course Structure
 
