@@ -10,6 +10,6 @@ I just want to have the time needed to put towards this capstone. I will have th
 
 ### Feb 5, 2023
 
-I have not made any progress this week. My situation at home has become more violent and that is taking up a bit of my time, as well as other homework with hard deadlines. Deadlines help, this type of project is hard to space out for me because with my type of work I will spend all the time towards the end of the semester rather than the beginning of the semester, but that can't happen this time. I need to stay at school longer to get work done and not get distracted eating at IDX. 
+I have not made any progress this week. My situation at home has become more hostile and that is taking up a bit of my time, as well as other homework with hard deadlines. Deadlines help, this type of project is hard to space out for me because with my type of work I will spend all the time towards the end of the semester rather than the beginning of the semester, but that can't happen this time. I need to stay at school longer to get work done and not get distracted eating at IDX. 
 
 I was able to talk to David Ginter however and he gave me some helpful advice for my project. He is definitely someone else I can discuss thi project with, he is invested and is an all around great guy. We have a pre existing relationship which makes talking to him about things easier because he already knows me and my work style. I will continue to meet with Professor Ginter throughout the duration of the project. 
