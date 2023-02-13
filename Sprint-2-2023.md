@@ -6,7 +6,9 @@ The way I see it, I want this sprint to create a viable first segment of the cla
 
 * Create Module 2 and 3
 
-* * Module 2 
+* * Module 2: Markup, Organization using markup, using Wiki's
+
+* * Module 3: TBD after meetings
 
 * Talk with Devin, David about status of project and progress and timeline
 
