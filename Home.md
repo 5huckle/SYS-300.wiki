@@ -4,7 +4,6 @@ Welcome to the SYS-300 wiki!
 
 [Basics of Tech Journaling](https://github.com/5huckle/SYS-300/wiki/1.1-Tech-Journaling-Basics)
 
-
 ## Deliverables
 
 [Design Project 1](https://github.com/5huckle/SYS-300/wiki/Design-Project-1)
@@ -14,6 +13,8 @@ Welcome to the SYS-300 wiki!
 [Abstract, Problem, Purpose](https://github.com/5huckle/SYS-300/wiki/Abstract,-Problem,-Purpose)
 
 [Accomplishments](https://github.com/5huckle/SYS-300/wiki/List-of-Accomplishments)
+
+[Sprint 1](https://github.com/5huckle/SYS-300/wiki/Sprint-1---2023)
 
 ### Course Structure
 
