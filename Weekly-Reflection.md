@@ -12,9 +12,14 @@ I just want to have the time needed to put towards this capstone. I will have th
 
 I have not made any progress this week. My situation at home has become more hostile and that is taking up a bit of my time, as well as other homework with hard deadlines. Deadlines help, this type of project is hard to space out for me because with my type of work I will spend all the time towards the end of the semester rather than the beginning of the semester, but that can't happen this time. I need to stay at school longer to get work done and not get distracted eating at IDX. 
 
-I was able to talk to David Ginter however and he gave me some helpful advice for my project. He is definitely someone else I can discuss thi project with, he is invested and is an all around great guy. We have a pre existing relationship which makes talking to him about things easier because he already knows me and my work style. I will continue to meet with Professor Ginter throughout the duration of the project.
+I was able to talk to David Ginter however and he gave me some helpful advice for my project. He is definitely someone else I can discuss this project with, he is invested and is an all around great guy. We have a pre existing relationship which makes talking to him about things easier because he already knows me and my work style. I will continue to meet with Professor Ginter throughout the duration of the project.
 
 ### Feb 12, 2023
 
-I still haven't made any progress. I am working with my therapist to come up with a method for getting work done in my current living situation because I cannot throw this semester away. I am not proud of my lack of progress, however there are just more important things going on at this point in time. I will make up all of the work and I will not bullshit it, I will put the time into designing a wuality class that people can benefit from. 
+I still haven't made any progress. I am working with my therapist to come up with a method for getting work done in my current living situation because I cannot throw this semester away. I am not proud of my lack of progress, however there are just more important things going on at this point in time. I will make up all of the work and I will not bullshit it, I will put the time into designing a quality class that people can benefit from. 
+
+### Feb 19, 2023
+
+I still haven't made any progress because I am going through a court process to get my roommate kicked out due to hostility and aggression. That is no excuse, but it is an accurate representation of how my week went.
+
 
