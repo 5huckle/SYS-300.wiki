@@ -20,6 +20,6 @@ I still haven't made any progress. I am working with my therapist to come up wit
 
 ### Feb 19, 2023
 
-I still haven't made any progress because I am going through a court process to get my roommate kicked out due to hostility and aggression. That is no excuse, but it is an accurate representation of how my week went.
+I still haven't made any progress because I am going through a court process to get my roommate kicked out due to hostility and aggression. That is no excuse, but it is an accurate representation of how my week went. 
 
 
