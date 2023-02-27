@@ -22,4 +22,6 @@ I still haven't made any progress. I am working with my therapist to come up wit
 
 I still haven't made any progress because I am going through a court process to get my roommate kicked out due to hostility and aggression. That is no excuse, but it is an accurate representation of how my week went. 
 
+### Feb 26, 2023
 
+Today my issue came to a near complete finish. I will be able to start working on my capstone today, though I will probably start tomorrow. I aim to finish the first assignment talking about the basics of Github and setting up a Wiki in the next day or two, then meeting with Ginter or Devin about what the rest of the first module should look like. What type of supporting information there should be available and any specific ways anything should be done. This semester has not gone at all how I would've liked, I am not happy about it but I am going to work hard to try and fix things quick. 
