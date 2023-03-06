@@ -25,3 +25,9 @@ I still haven't made any progress because I am going through a court process to 
 ### Feb 26, 2023
 
 Today my issue came to a near complete finish. I will be able to start working on my capstone today, though I will probably start tomorrow. I aim to finish the first assignment talking about the basics of Github and setting up a Wiki in the next day or two, then meeting with Ginter or Devin about what the rest of the first module should look like. What type of supporting information there should be available and any specific ways anything should be done. This semester has not gone at all how I would've liked, I am not happy about it but I am going to work hard to try and fix things quick. 
+
+### March 5, 2023
+
+I don't know how a week passed already, everything at home resolved and I am able to work at home again. I seemed to have reached a bit of a standstill with my work, which is really far behind. It is still salvageable, I just need to set aside serious time to developing this course and the content within it. I will be going into school tomorrow, Monday, to talk to Devin and see how I should proceed. I am not happy with the way this semester is going, I did aim for no drama however unforeseen circumstances led to this. I will be working my butt off to get back on track. 
+
+I will attempt to finish the first assignment tonight. 
