@@ -31,3 +31,9 @@ Today my issue came to a near complete finish. I will be able to start working o
 I don't know how a week passed already, everything at home resolved and I am able to work at home again. I seemed to have reached a bit of a standstill with my work, which is really far behind. It is still salvageable, I just need to set aside serious time to developing this course and the content within it. I will be going into school tomorrow, Monday, to talk to Devin and see how I should proceed. I am not happy with the way this semester is going, I did aim for no drama however unforeseen circumstances led to this. I will be working my butt off to get back on track. 
 
 I will attempt to finish the first assignment tonight. 
+
+### March 17, 2023
+
+I have made actual progress this week. I decided to restructure the way I organize my lessons. Instead of combining the instructions and the deliverables and the how-to guide all in one long, confusing, running document, I separated the instructions from the how-to so that the assignments can be compact and concise, while still retaining links to the detailed how-to guides. 
+
+Over Spring Break I was focused on other classes, so I did not get to work on this as much as I would have liked, however progress has started and that is the best thing I could ask for right now. 
