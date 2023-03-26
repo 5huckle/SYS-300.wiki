@@ -37,3 +37,9 @@ I will attempt to finish the first assignment tonight.
 I have made actual progress this week. I decided to restructure the way I organize my lessons. Instead of combining the instructions and the deliverables and the how-to guide all in one long, confusing, running document, I separated the instructions from the how-to so that the assignments can be compact and concise, while still retaining links to the detailed how-to guides. 
 
 Over Spring Break I was focused on other classes, so I did not get to work on this as much as I would have liked, however progress has started and that is the best thing I could ask for right now. 
+
+### March 26, 2023
+
+I had a very productive meeting with Devin and gained some focus for this Sprint 3 finally. I made a plan to salvage the capstone essentially, I have a written task list that are achievable goals if I dedicate the time to this project. I feel good about the project, I can make progress at a steady rate and I have enough time to do so. I just hope my capstone is of high enough quality. 
+
+I am mentally preparing, as well as chunking out blocks of my time to work on this capstone to ensure that I am going to keep making progress on this. I am going to make significant effort to continue to progress this capstone project, I have spent too much time not working. I am in the zone.  
