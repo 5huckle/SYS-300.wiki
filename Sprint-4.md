@@ -11,4 +11,4 @@ Move capstone from google drive to canvas
 Finish all videos
 
 
-Discrete Tasks are going in the Project Kanban Board [Here]
+Discrete Tasks are going in the Project Kanban Board [Here](https://github.com/users/5huckle/projects/2)
