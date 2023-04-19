@@ -8,6 +8,7 @@ This week, I was able to complete a mock up of the first module and how it might
 
 I just want to have the time needed to put towards this capstone. I will have the time soon, in the mean time I am trying to do at least the bare minimum to stay on track. 
 
+
 ### Feb 5, 2023
 
 I have not made any progress this week. My situation at home has become more hostile and that is taking up a bit of my time, as well as other homework with hard deadlines. Deadlines help, this type of project is hard to space out for me because with my type of work I will spend all the time towards the end of the semester rather than the beginning of the semester, but that can't happen this time. I need to stay at school longer to get work done and not get distracted eating at IDX. 
