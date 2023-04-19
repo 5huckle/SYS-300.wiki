@@ -43,3 +43,13 @@ Over Spring Break I was focused on other classes, so I did not get to work on th
 I had a very productive meeting with Devin and gained some focus for this Sprint 3 finally. I made a plan to salvage the capstone essentially, I have a written task list that are achievable goals if I dedicate the time to this project. I feel good about the project, I can make progress at a steady rate and I have enough time to do so. I just hope my capstone is of high enough quality. 
 
 I am mentally preparing, as well as chunking out blocks of my time to work on this capstone to ensure that I am going to keep making progress on this. I am going to make significant effort to continue to progress this capstone project, I have spent too much time not working. I am in the zone.  
+
+### April 3, 2023
+
+I have started to create the assignments that will be on the Cavnas page. I organized the course into three separate modules for three separate tools, I have the capability to adfd more thanks to this organizational structure, and within each module there will be various difficulties of assignments that will help students learn everything from basic account setup to advanced journaling and organization techniques. The benefit of organizing a class like this is students and faculty can navigate between what is available much easier and they can see which level of difficulty would be right for them. 
+
+It does feel like I am cutting it close, this is not how I wanted this capstone to go at all, however it isn't over yet. I still have the potential to produce a very helpful and comprehensive guide to these tools that will help students bridge the gap between not understanding tech journals and having useful ones.
+
+### April 18, 2023
+
+I have made significant progress on my capstone. I have managed to finish quite a few assignments and guides, I finalized how I would like the course to look (instructor approval wouldn't hurt for this though). I managed to retroactively add things to my project board and I made a plan for how I am going to finish the semester with a completed project. The only difficult thing right now is just getting the work done with my workload and only having less than a month left in school. 
