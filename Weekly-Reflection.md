@@ -54,3 +54,9 @@ It does feel like I am cutting it close, this is not how I wanted this capstone 
 ### April 18, 2023
 
 I have made significant progress on my capstone. I have managed to finish quite a few assignments and guides, I finalized how I would like the course to look (instructor approval wouldn't hurt for this though). I managed to retroactively add things to my project board and I made a plan for how I am going to finish the semester with a completed project. The only difficult thing right now is just getting the work done with my workload and only having less than a month left in school. 
+
+### Final Reflection April 23, 2023
+
+I have finished all of the intro assignments and guides, as well as transferred the intro guides and assignments over to my Canvas class webpage. I am still working on finishing the medium and advanced guides, as well as recording all the videos, however the end is in sight. I found it particularly difficult to complete the basic assignments because 1) there was no time limit associated with it really, it was just a task I was intended to complete alone and on my own timeline, which inevitably leads to it being left till towards the end. Not intentionally, I just have poor time management sometimes and have had quite an interesting semester. 
+
+I must say that I have gotten a lot better about recording videos and talking to no one on a screen. The first video was hard and I had to re-record it a lot, however as I progressed into the videos it came more fluently and seamlessly.
